@@ -1,0 +1,182 @@
+{
+  "report": {
+    "url": "https://www.kariton.com.ph/",
+    "business_name": null,
+    "generated_at": "2026-12-11T17:39:05.241173Z",
+    "executive_summary": "Kariton\u2019s website is in excellent shape overall, with a very strong score and standout results in local visibility, site speed, conversion, and technical setup. The main area to improve is search visibility: the homepage copy is close, but it could be clearer about location and why someone should click. The biggest opportunity is a small SEO polish that could help more nearby customers find and choose the business without changing the site structure. One item could not be checked: the Google Business Profile, because the business name was not provided.",
+    "overall_score": 95,
+    "scores": {
+      "seo": 80,
+      "local": 100,
+      "performance": 99,
+      "conversion": 100,
+      "technical": 100
+    },
+    "findings": [
+      {
+        "title": "Homepage H1 does not include the location",
+        "category": "seo",
+        "severity": "medium",
+        "evidence": "H1 = \u201cFilipino and asian-inspired artisanal Gelato, Sorbet & Desserts\u201d",
+        "recommendation": "Update the homepage H1 to include the primary service and location, e.g. \u201cFilipino-Inspired Gelato in Metro Manila\u201d or a similarly clear local phrase.",
+        "kb_sources": [
+          "local_seo_basics.md"
+        ]
+      },
+      {
+        "title": "Meta description lacks a clear reason to click",
+        "category": "seo",
+        "severity": "medium",
+        "evidence": "Meta description = \u201cArtisanal gelato, sorbet, soft serve and gelato cakes inspired by Filipino desserts, made from scratch. Visit Kariton in Alabang, BGC and Salcedo Village, Makati.\u201d",
+        "recommendation": "Revise the meta description to keep the service and location, and add a stronger benefit or CTA that gives searchers a reason to click.",
+        "kb_sources": [
+          "local_seo_basics.md"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "priority": 1,
+        "action": "Update the homepage H1 to include the main service and location, such as \u201cFilipino-Inspired Gelato in Metro Manila.\u201d",
+        "expected_impact": "Helps search engines and visitors immediately understand what you offer and where you serve, which can improve local search visibility.",
+        "effort": "low"
+      },
+      {
+        "priority": 2,
+        "action": "Rewrite the meta description to add a stronger reason to click, such as a clear benefit, specialty, or invitation to visit.",
+        "expected_impact": "Can increase click-throughs from search results by making the listing more compelling.",
+        "effort": "low"
+      },
+      {
+        "priority": 3,
+        "action": "Keep the current title tag, local business structured data, and location signals in place since they are already working well.",
+        "expected_impact": "Protects strong local SEO performance and avoids undoing what is already helping rankings.",
+        "effort": "low"
+      },
+      {
+        "priority": 4,
+        "action": "Review the main search snippets for the top pages and make sure each one clearly states the service, location, and a simple benefit.",
+        "expected_impact": "Improves consistency across search results and can lift traffic from branded and non-branded searches.",
+        "effort": "medium"
+      },
+      {
+        "priority": 5,
+        "action": "If you manage multiple locations, make sure each location page has unique text, hours, and contact details.",
+        "expected_impact": "Supports stronger local rankings for each branch and reduces confusion for search engines and customers.",
+        "effort": "medium"
+      }
+    ],
+    "strengths": [
+      "Title tag is present and specific: \u201cKariton | Filipino-Inspired Gelato in Metro Manila\u201d",
+      "Meta description is present and location-aware",
+      "Canonical URL is set",
+      "Open Graph tags are configured, including image, title, description, and alt text",
+      "Homepage uses one H1",
+      "Local business structured data is present with relevant types including Organization, Place, WebSite, MobileApplication, Offer, IceCreamShop, PostalAddress, and OpeningHoursSpecification",
+      "Core Web Vitals are strong: mobile performance score 99, desktop performance score 100, mobile CLS 0.00058, desktop CLS 0.00016",
+      "CTA options are visible for key actions like Contact, Book a cart, Find a store, and See the menu"
+    ],
+    "limitations": [
+      "Google Business Profile was not checked: no business name was provided."
+    ],
+    "data_sources": [
+      "Website HTML (https://www.kariton.com.ph/)",
+      "Google PageSpeed Insights (mobile)",
+      "Google PageSpeed Insights (desktop)",
+      "Knowledge base: conversion_cta_best_practices.md",
+      "Knowledge base: google_business_profile.md",
+      "Knowledge base: local_seo_basics.md",
+      "Knowledge base: page_speed_core_web_vitals.md"
+    ],
+    "markdown": "# Marketing Audit: https://www.kariton.com.ph/\n\n**URL:** https://www.kariton.com.ph/  \n**Generated:** 2026-12-11 17:39 UTC  \n**Overall score:** 95/100\n\n## Executive summary\n\nKariton\u2019s website is in excellent shape overall, with a very strong score and standout results in local visibility, site speed, conversion, and technical setup. The main area to improve is search visibility: the homepage copy is close, but it could be clearer about location and why someone should click. The biggest opportunity is a small SEO polish that could help more nearby customers find and choose the business without changing the site structure. One item could not be checked: the Google Business Profile, because the business name was not provided.\n\n## Scores\n\n| Category | Score |\n|---|---|\n| Seo | 80 |\n| Local | 100 |\n| Performance | 99 |\n| Conversion | 100 |\n| Technical | 100 |\n\n## Findings\n\n### 1. Homepage H1 does not include the location\n\n**Severity:** medium \u00b7 **Category:** seo\n\n- **Evidence:** H1 = \u201cFilipino and asian-inspired artisanal Gelato, Sorbet & Desserts\u201d\n- **Recommendation:** Update the homepage H1 to include the primary service and location, e.g. \u201cFilipino-Inspired Gelato in Metro Manila\u201d or a similarly clear local phrase.\n- **Sources:** local_seo_basics.md\n\n### 2. Meta description lacks a clear reason to click\n\n**Severity:** medium \u00b7 **Category:** seo\n\n- **Evidence:** Meta description = \u201cArtisanal gelato, sorbet, soft serve and gelato cakes inspired by Filipino desserts, made from scratch. Visit Kariton in Alabang, BGC and Salcedo Village, Makati.\u201d\n- **Recommendation:** Revise the meta description to keep the service and location, and add a stronger benefit or CTA that gives searchers a reason to click.\n- **Sources:** local_seo_basics.md\n\n## What is working well\n\n- Title tag is present and specific: \u201cKariton | Filipino-Inspired Gelato in Metro Manila\u201d\n- Meta description is present and location-aware\n- Canonical URL is set\n- Open Graph tags are configured, including image, title, description, and alt text\n- Homepage uses one H1\n- Local business structured data is present with relevant types including Organization, Place, WebSite, MobileApplication, Offer, IceCreamShop, PostalAddress, and OpeningHoursSpecification\n- Core Web Vitals are strong: mobile performance score 99, desktop performance score 100, mobile CLS 0.00058, desktop CLS 0.00016\n- CTA options are visible for key actions like Contact, Book a cart, Find a store, and See the menu\n\n## Recommended action plan\n\n1. **Update the homepage H1 to include the main service and location, such as \u201cFilipino-Inspired Gelato in Metro Manila.\u201d**: Helps search engines and visitors immediately understand what you offer and where you serve, which can improve local search visibility. _(effort: low)_\n2. **Rewrite the meta description to add a stronger reason to click, such as a clear benefit, specialty, or invitation to visit.**: Can increase click-throughs from search results by making the listing more compelling. _(effort: low)_\n3. **Keep the current title tag, local business structured data, and location signals in place since they are already working well.**: Protects strong local SEO performance and avoids undoing what is already helping rankings. _(effort: low)_\n4. **Review the main search snippets for the top pages and make sure each one clearly states the service, location, and a simple benefit.**: Improves consistency across search results and can lift traffic from branded and non-branded searches. _(effort: medium)_\n5. **If you manage multiple locations, make sure each location page has unique text, hours, and contact details.**: Supports stronger local rankings for each branch and reduces confusion for search engines and customers. _(effort: medium)_\n\n## What this audit could not check\n\n- Google Business Profile was not checked: no business name was provided.\n\n## Data sources\n\n- Website HTML (https://www.kariton.com.ph/)\n- Google PageSpeed Insights (mobile)\n- Google PageSpeed Insights (desktop)\n- Knowledge base: conversion_cta_best_practices.md\n- Knowledge base: google_business_profile.md\n- Knowledge base: local_seo_basics.md\n- Knowledge base: page_speed_core_web_vitals.md\n"
+  },
+  "trace": [
+    {
+      "agent": "supervisor",
+      "action": "route:scraper",
+      "detail": "Need website data first",
+      "ok": true
+    },
+    {
+      "agent": "scraper",
+      "action": "fetch_page",
+      "detail": "{\"url\": \"https://www.kariton.com.ph/\"}",
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "action": "route:performance",
+      "detail": "Page data is ready; run CWV next.",
+      "ok": true
+    },
+    {
+      "agent": "performance",
+      "action": "check_page_speed",
+      "detail": "{\"url\": \"https://www.kariton.com.ph/\", \"strategy\": \"mobile\"}",
+      "ok": true
+    },
+    {
+      "agent": "performance",
+      "action": "check_page_speed",
+      "detail": "{\"url\": \"https://www.kariton.com.ph/\", \"strategy\": \"desktop\"}",
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "action": "route:analyst",
+      "detail": "Website and speed data are ready.",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"title tag best practices ideal length unique primary keyword brand marketing audit\"}",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"meta description best practices ideal length call to action marketing audit\"}",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"local business schema structured data best practices organization place postaladdress openinghours markup\"}",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"core web vitals thresholds LCP INP CLS good needs improvement poor marketing audit\"}",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"CTA best practices above the fold clear call to action contact phone form location page marketing audit\"}",
+      "ok": true
+    },
+    {
+      "agent": "analyst",
+      "action": "search_best_practices",
+      "detail": "{\"query\": \"image alt text best practices accessibility descriptive alt text marketing audit\"}",
+      "ok": true
+    },
+    {
+      "agent": "supervisor",
+      "action": "route:report",
+      "detail": "Findings ready; write report.",
+      "ok": true
+    },
+    {
+      "agent": "report",
+      "action": "write_report",
+      "detail": "score=95",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "model": "gpt-5.4-mini",
+  "duration_s": 64
+}

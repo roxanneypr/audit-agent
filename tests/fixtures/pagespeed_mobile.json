@@ -1,0 +1,40 @@
+{
+  "id": "https://example.com/",
+  "loadingExperience": {
+    "overall_category": "AVERAGE",
+    "metrics": {
+      "LARGEST_CONTENTFUL_PAINT_MS": {"percentile": 3100, "category": "AVERAGE"},
+      "INTERACTION_TO_NEXT_PAINT": {"percentile": 180, "category": "FAST"},
+      "CUMULATIVE_LAYOUT_SHIFT_SCORE": {"percentile": 12, "category": "AVERAGE"},
+      "FIRST_CONTENTFUL_PAINT_MS": {"percentile": 1700, "category": "FAST"},
+      "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {"percentile": 900, "category": "AVERAGE"}
+    }
+  },
+  "lighthouseResult": {
+    "categories": {"performance": {"score": 0.47}},
+    "audits": {
+      "first-contentful-paint": {"numericValue": 2100.5, "score": 0.8},
+      "largest-contentful-paint": {"numericValue": 5200.2, "score": 0.2},
+      "total-blocking-time": {"numericValue": 640, "score": 0.3},
+      "cumulative-layout-shift": {"numericValue": 0.08, "score": 0.95},
+      "speed-index": {"numericValue": 4300, "score": 0.5},
+      "uses-optimized-images": {
+        "title": "Efficiently encode images", "score": 0.4,
+        "details": {"type": "opportunity", "overallSavingsMs": 1200}
+      },
+      "unused-javascript": {
+        "title": "Reduce unused JavaScript", "score": 0.1,
+        "details": {"type": "opportunity", "overallSavingsMs": 2400}
+      },
+      "uses-text-compression": {
+        "title": "Enable text compression", "score": 1,
+        "details": {"type": "opportunity", "overallSavingsMs": 0}
+      },
+      "unminified-javascript": {
+        "title": "Minify JavaScript", "score": 0.5,
+        "details": {"type": "opportunity", "overallSavingsMs": 0}
+      },
+      "dom-size": {"title": "Avoids an excessive DOM size", "score": 0.6, "details": {"type": "table"}}
+    }
+  }
+}
