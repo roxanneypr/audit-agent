@@ -1,5 +1,7 @@
 # audit-agent
 
+[![CI](https://github.com/roxanneypr/audit-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/roxanneypr/audit-agent/actions/workflows/ci.yml)
+
 A multi-agent system that runs a **marketing audit** of a local business website with minimal
 human input. Give it a URL, plus a business name and location if you have them. A team of LLM
 agents gathers data, compares it against a best-practices knowledge base (RAG), and returns a
@@ -198,7 +200,7 @@ tests/                 tool tests (HTTP mocked), graph tests (scripted fake LLM)
 ## Testing
 
 ```bash
-uv run pytest            # 45 tests, no network or API keys needed
+uv run pytest            # 45 tests, no API keys needed
 uv run ruff check .      # lint
 uv run ruff format .     # format
 ```
@@ -212,7 +214,10 @@ uv run ruff format .     # format
   step and visit caps, invalid routing, structured-output retry, partial state on failure,
   and "not assessed" scoring.
 - **A regression test** for a race condition in parallel knowledge-base searches. It fails
-  without the fix.
+  without the fix. This is the only test that touches the network: it downloads the local
+  embedding model (about 80 MB) on its first run.
+- **CI** (GitHub Actions) runs lint, format check and the full test suite on Python 3.11 and
+  3.12 for every push and pull request.
 
 ## Known limitations
 
